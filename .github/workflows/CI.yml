@@ -82,7 +82,7 @@ jobs:
             -B "$BUILD_DIR-local-contracts" \
             -DCMAKE_BUILD_TYPE="$BUILD_TYPE" \
             -DC2_BASE64_SOURCE_DIR="$GITHUB_WORKSPACE/thirdParty/base64" \
-            -Dnlohmann_json_DIR="$GITHUB_WORKSPACE/$BUILD_DIR/conan/build/Release/generators" \
+            -DCMAKE_PREFIX_PATH="$GITHUB_WORKSPACE/$BUILD_DIR/conan/build/Release/generators" \
             -DCMAKE_CXX_COMPILER_LAUNCHER=ccache
 
       - name: Build local module contracts
